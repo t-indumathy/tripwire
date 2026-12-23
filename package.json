@@ -1,0 +1,17 @@
+{
+  "name": "ui-honeytoken-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Node.js demo for UI honeytoken tripwires",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "test:agents": "node agents/run-all.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.58.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

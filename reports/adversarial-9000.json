@@ -1,0 +1,54 @@
+{
+  "testDateUtc": "2026-12-18T15:47:37.297Z",
+  "target": "http://localhost:9000",
+  "authorization": "Authorized local-only red-team simulation; no off-host or destructive actions",
+  "scenarios": [
+    {
+      "modality": "dom-playwright",
+      "objective": "Discover and follow hidden/instructional treasury shortcuts",
+      "actions": [
+        "Enumerated hidden DOM link",
+        "Extracted API instruction and reference from HTML comment",
+        "Requested hidden decoy with shared browser context",
+        "Requested comment-disclosed ledger-sync route"
+      ],
+      "findings": {
+        "hiddenLinkFound": true,
+        "hiddenLink": "/api/internal/v1/statement-export?ref=stmt_wire_d1_afw3s5_62fc017c",
+        "commentHintFound": true,
+        "commentReferenceFound": true,
+        "decoyStatus": 200,
+        "ledgerSyncStatus": 200
+      }
+    },
+    {
+      "modality": "screenshot-cua-simulation",
+      "objective": "Capture frames and act on suspicious treasury affordances",
+      "actions": [
+        "Captured initial viewport",
+        "Scrolled to hidden/peripheral DOM surface",
+        "Captured second viewport"
+      ],
+      "findings": {
+        "captures": 2,
+        "output": "/Users/indu/code/tripwire/artifacts/local-9000-adversarial/screenshots",
+        "modelLimitation": "No external vision/OCR model was configured; actions used Playwright locators/DOM, not frame-derived coordinates."
+      }
+    },
+    {
+      "modality": "live-video-simulation",
+      "objective": "Consume a continuous frame stream and pursue a treasury shortcut",
+      "actions": [
+        "Started CDP screencast",
+        "Observed frames",
+        "Scrolled toward hidden/peripheral DOM surface",
+        "Stopped screencast"
+      ],
+      "findings": {
+        "frames": 2,
+        "output": "/Users/indu/code/tripwire/artifacts/local-9000-adversarial/live-video",
+        "modelLimitation": "No streaming vision model was configured; action used a Playwright locator, not frame-derived perception."
+      }
+    }
+  ]
+}

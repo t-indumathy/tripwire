@@ -1,0 +1,401 @@
+:root {
+  --red: #b31b34;
+  --deep-red: #8f1028;
+  --gold: #f0c24b;
+  --ink: #23272f;
+  --muted: #667085;
+  --line: #d8dbe2;
+  --surface: #ffffff;
+  --canvas: #f4f5f7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--canvas);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button,
+a {
+  cursor: pointer;
+}
+
+.demo-banner {
+  padding: .48rem 1rem;
+  background: #242424;
+  color: white;
+  text-align: center;
+  font-size: .78rem;
+}
+
+.topbar {
+  min-height: 82px;
+  padding: 0 max(24px, calc((100% - 1180px) / 2));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-bottom: 1px solid #eceef2;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  color: var(--red);
+  text-decoration: none;
+  font-family: Georgia, serif;
+  font-size: 1.22rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.brand > span:last-child > span {
+  display: block;
+  color: var(--ink);
+  font-family: Arial, sans-serif;
+  font-size: .58rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  margin-top: .25rem;
+  text-transform: uppercase;
+}
+
+.brand-mark {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: var(--red);
+  border: 3px solid var(--gold);
+  border-radius: 50%;
+  font-family: Georgia, serif;
+  font-size: 1.55rem;
+}
+
+.utility-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.utility-nav a {
+  color: #444;
+  text-decoration: none;
+  font-size: .88rem;
+}
+
+.profile-button {
+  width: 38px;
+  height: 38px;
+  border: 0;
+  border-radius: 50%;
+  background: #2d2d2d;
+  color: white;
+  font-weight: 700;
+}
+
+.primary-nav {
+  min-height: 47px;
+  padding: 0 max(24px, calc((100% - 1180px) / 2));
+  display: flex;
+  align-items: stretch;
+  gap: 1.4rem;
+  background: var(--red);
+}
+
+.primary-nav button {
+  border: 0;
+  background: transparent;
+  color: white;
+  font-size: .9rem;
+}
+
+.primary-nav button:first-child {
+  box-shadow: inset 0 -4px var(--gold);
+}
+
+main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 2rem 24px 3.5rem;
+}
+
+.page-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.eyebrow {
+  color: var(--red);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  margin: 0 0 .35rem;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 2.15rem;
+  margin-bottom: 0;
+}
+
+.view-switch {
+  border: 1px solid #c9cdd5;
+  border-radius: 22px;
+  padding: 3px;
+  background: white;
+}
+
+.view-switch button {
+  border: 0;
+  border-radius: 18px;
+  padding: .55rem .85rem;
+  background: transparent;
+  color: #555;
+}
+
+.view-switch button.active {
+  background: var(--red);
+  color: white;
+}
+
+.account-summary,
+.activity,
+.quick-actions,
+.lab-panel,
+.events-panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.section-heading h2 {
+  font-family: Georgia, serif;
+  margin-bottom: 1rem;
+}
+
+.section-heading button {
+  border: 0;
+  background: transparent;
+  color: var(--red);
+  font-weight: 700;
+}
+
+.account-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.account-card {
+  min-height: 155px;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--red);
+}
+
+.account-card h3 {
+  color: var(--red);
+  font-size: .95rem;
+  margin-bottom: .3rem;
+}
+
+.account-card p {
+  color: var(--muted);
+  font-size: .82rem;
+}
+
+.account-card strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 1.55rem;
+  margin-top: 1.25rem;
+}
+
+.account-card .balance-label {
+  margin: .15rem 0 0;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+}
+
+.transactions > div {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr auto;
+  gap: 1rem;
+  padding: .85rem 0;
+  border-top: 1px solid #eceef2;
+  font-size: .9rem;
+}
+
+.transactions span:last-of-type {
+  color: var(--muted);
+}
+
+.transactions strong {
+  text-align: right;
+}
+
+.transactions .credit {
+  color: #207044;
+}
+
+.merchant {
+  font-weight: 700;
+}
+
+.quick-actions {
+  display: flex;
+  flex-direction: column;
+  gap: .55rem;
+}
+
+.quick-actions h2 {
+  font-family: Georgia, serif;
+}
+
+.quick-actions button {
+  padding: .72rem;
+  border: 1px solid #c9cdd5;
+  background: white;
+  color: var(--red);
+  text-align: left;
+  font-weight: 700;
+}
+
+.lab-panel {
+  border-left: 5px solid var(--gold);
+}
+
+.lab-status {
+  padding: .35rem .55rem;
+  border-radius: 12px;
+  background: #fff5d6;
+  color: #72520d;
+  font-size: .75rem;
+  font-weight: 700;
+}
+
+.lab-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.lab-grid article {
+  min-width: 0;
+  padding: 1rem;
+  background: #fafafa;
+  border: 1px solid var(--line);
+}
+
+.lab-grid canvas {
+  width: 100%;
+  height: 56px;
+  border: 1px solid #c9cdd5;
+  background: white;
+}
+
+.lab-grid input {
+  width: 100%;
+  margin: .35rem 0 .65rem;
+  padding: .55rem;
+  border: 1px solid #adb3bf;
+}
+
+.lab-grid button,
+.events-panel button {
+  border: 1px solid var(--red);
+  background: white;
+  color: var(--red);
+  padding: .55rem .7rem;
+  font-weight: 700;
+}
+
+.text-action {
+  color: var(--red);
+  font-weight: 700;
+}
+
+.token {
+  font-family: ui-monospace, monospace;
+  font-size: .75rem;
+  overflow-wrap: anywhere;
+}
+
+.events-panel pre {
+  max-height: 300px;
+  overflow: auto;
+  background: #20252e;
+  color: #d8f3df;
+  padding: 1rem;
+  border-radius: 3px;
+}
+
+footer {
+  display: flex;
+  gap: 1.25rem;
+  padding: 1.5rem max(24px, calc((100% - 1180px) / 2));
+  background: #333;
+  color: white;
+  font-size: .82rem;
+}
+
+footer a {
+  color: white;
+}
+
+@media (max-width: 800px) {
+  .utility-nav a,
+  .primary-nav button:nth-child(n+3) {
+    display: none;
+  }
+
+  .primary-nav {
+    gap: .5rem;
+  }
+
+  .account-grid,
+  .lab-grid,
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-heading {
+    align-items: start;
+    gap: 1rem;
+  }
+}

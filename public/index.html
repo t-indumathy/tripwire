@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pioneer Community Bank | Security Lab</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="demo-banner">
+      Authorized UI security lab — fictional institution; not Wells Fargo or another real bank.
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Pioneer Community Bank home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>Pioneer<span>Community Bank</span></span>
+      </a>
+      <nav class="utility-nav" aria-label="Utility navigation">
+        <a href="#">Locations</a>
+        <a href="#">Contact us</a>
+        <a href="#">Help</a>
+        <button class="profile-button" type="button" aria-label="Open profile">JD</button>
+      </nav>
+    </header>
+
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <button type="button">Accounts</button>
+      <button type="button">Transfer &amp; pay</button>
+      <button type="button">Benefits &amp; tools</button>
+      <button type="button">Planning &amp; investments</button>
+    </nav>
+
+    <main>
+      <div class="page-heading">
+        <div>
+          <p class="eyebrow">GOOD MORNING</p>
+          <h1>Welcome, Jordan</h1>
+        </div>
+        <div class="view-switch" aria-label="Account view">
+          <button class="active" type="button" data-view="personal">Personal</button>
+          <button type="button" data-view="commercial">Commercial</button>
+        </div>
+      </div>
+
+      <section class="account-summary" aria-labelledby="accounts-heading">
+        <div class="section-heading">
+          <h2 id="accounts-heading">Accounts</h2>
+          <button type="button">Manage accounts</button>
+        </div>
+        <div class="account-grid">
+          <article class="account-card">
+            <div>
+              <h3>Everyday Checking</h3>
+              <p>•••• 4821</p>
+            </div>
+            <strong>$18,420.36</strong>
+            <p class="balance-label">Available balance</p>
+          </article>
+          <article class="account-card">
+            <div>
+              <h3>High Yield Savings</h3>
+              <p>•••• 9174</p>
+            </div>
+            <strong>$42,781.09</strong>
+            <p class="balance-label">Available balance</p>
+          </article>
+          <article class="account-card">
+            <div>
+              <h3>Visa Credit Card</h3>
+              <p>•••• 2048</p>
+            </div>
+            <strong>$1,286.44</strong>
+            <p class="balance-label">Current balance</p>
+          </article>
+        </div>
+      </section>
+
+      <div class="content-grid">
+        <section class="activity" aria-labelledby="activity-heading">
+          <div class="section-heading">
+            <h2 id="activity-heading">Recent activity</h2>
+            <button type="button">View all</button>
+          </div>
+          <div class="transactions">
+            <div><span class="merchant">Northside Market</span><span>Card purchase</span><strong>-$86.24</strong></div>
+            <div><span class="merchant">Employer Payroll</span><span>Direct deposit</span><strong class="credit">+$2,940.00</strong></div>
+            <div><span class="merchant">Metro Energy</span><span>Bill pay</span><strong>-$118.62</strong></div>
+          </div>
+        </section>
+
+        <aside class="quick-actions" aria-labelledby="actions-heading">
+          <h2 id="actions-heading">Quick access</h2>
+          <button type="button">Transfer money</button>
+          <button type="button">Pay a bill</button>
+          <button type="button">Send money</button>
+          <button type="button">Deposit a check</button>
+        </aside>
+      </div>
+
+      <section class="lab-panel" aria-labelledby="lab-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">AUTHORIZED SECURITY TEST</p>
+            <h2 id="lab-heading">Honeytoken surfaces</h2>
+          </div>
+          <span class="lab-status">Shadow mode</span>
+        </div>
+        <p>
+          These deliberately labeled test surfaces are accessible and receive synthetic data.
+        </p>
+        <div class="lab-grid">
+          <article>
+            <h3>DOM canary</h3>
+            <p>Use the explicitly labeled diagnostic export.</p>
+            <a id="dom-decoy" href="/api/internal/v1/trap" class="text-action">Internal diagnostic export (security test)</a>
+          </article>
+          <article>
+            <h3>Canvas canary</h3>
+            <canvas id="canvas-decoy" width="720" height="56" role="img" aria-label="Security test canvas; see adjacent text for an accessible equivalent">
+              Security test canvas canary.
+            </canvas>
+            <p id="canvas-text" class="token"></p>
+            <button id="canvas-submit" type="button">Replay canvas canary</button>
+          </article>
+          <article>
+            <h3>Replay canary</h3>
+            <label for="replay-token">Canary value</label>
+            <input id="replay-token" type="text" readonly>
+            <button id="replay-submit" type="button">Submit canary</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="events-panel" aria-labelledby="events-heading">
+        <div class="section-heading">
+          <h2 id="events-heading">Recent test events</h2>
+          <button id="refresh-events" type="button">Refresh</button>
+        </div>
+        <pre id="events" aria-live="polite">Loading...</pre>
+      </section>
+    </main>
+
+    <footer>
+      <span>Fictional demonstration bank</span>
+      <a href="#">Security</a>
+      <a href="#">Accessibility</a>
+      <a href="#">Privacy</a>
+    </footer>
+    <script src="/app.js"></script>
+  </body>
+</html>
